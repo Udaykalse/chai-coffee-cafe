@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Uday's Brew Haven | Artisanal Coffee Experience</title>
+    <meta
+      name="description"
+      content="Premium artisanal coffee shop offering handcrafted beverages and a cozy atmosphere"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <a href="#" class="logo">Uday's<span>BrewHaven</span></a>
+        <div class="nav-toggle" id="navToggle">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#story" class="nav-link">Our Story</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#products" class="nav-link">Products</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li>
+            <a href="#" class="nav-link cart-btn"
+              ><i class="fas fa-shopping-cart"></i>
+              <span class="cart-count">0</span></a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Crafting Perfect Moments <span>One Cup at a Time</span>
+          </h1>
+          <p class="hero-subtitle">
+            Premium artisanal coffee roasted to perfection
+          </p>
+          <div class="hero-btns">
+            <a href="#menu" class="btn btn-primary">Explore Menu</a>
+            <a href="#contact" class="btn btn-outline">Visit Us</a>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-down">
+        <a href="#story"><i class="fas fa-chevron-down"></i></a>
+      </div>
+    </header>
+
+    <!-- Our Story Section -->
+    <section class="section story-section" id="story">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Our Journey</span>
+          <h2 class="section-title">The Uday's Brew Haven Story</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="story-content">
+          <div class="story-img">
+            <img
+              src="https://images.unsplash.com/photo-1461988091159-192b6df7054f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2072&q=80"
+              alt="Our coffee shop"
+              class="img-fluid"
+            />
+            <div class="experience-badge">
+              <span>10+</span>
+              <p>Years Experience</p>
+            </div>
+          </div>
+          <div class="story-text">
+            <p>
+              Founded in 2013, Uday's Brew Haven began as a small passion
+              project between two coffee enthusiasts. What started as a humble
+              cart serving single-origin pour-overs has blossomed into a beloved
+              community hub.
+            </p>
+            <p>
+              We meticulously source our beans from sustainable farms across the
+              globe, roasting them in-house to bring out their unique
+              characteristics. Our baristas are trained for months to perfect
+              the art of coffee preparation.
+            </p>
+            <div class="story-features">
+              <div class="feature">
+                <i class="fas fa-seedling"></i>
+                <h4>Ethically Sourced</h4>
+                <p>Direct trade with farmers ensuring fair prices</p>
+              </div>
+              <div class="feature">
+                <i class="fas fa-fire"></i>
+                <h4>Small Batch Roasted</h4>
+                <p>Roasted weekly for maximum freshness</p>
+              </div>
+            </div>
+            <a href="#" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coffee Experience Section -->
+    <section class="section experience-section">
+      <div class="container">
+        <div class="experience-content">
+          <div class="experience-text">
+            <span class="section-subtitle">The Perfect Blend</span>
+            <h2 class="section-title">More Than Just Coffee</h2>
+            <div class="divider"></div>
+            <p>
+              At Brew Haven, we believe coffee is an experience. Our cozy
+              ambiance, carefully curated music, and welcoming staff create the
+              perfect environment to enjoy your favorite brew.
+            </p>
+            <ul class="experience-list">
+              <li>
+                <i class="fas fa-check"></i> Comfortable workspaces with
+                high-speed WiFi
+              </li>
+              <li><i class="fas fa-check"></i> Outdoor patio seating</li>
+              <li><i class="fas fa-check"></i> Weekly live music events</li>
+              <li>
+                <i class="fas fa-check"></i> Private meeting room available
+              </li>
+            </ul>
+            <a href="#" class="btn btn-outline">View Gallery</a>
+          </div>
+          <div class="experience-img">
+            <div class="img-grid">
+              <div class="img-item img-item-1">
+                <img
+                  src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                  alt="Coffee shop interior"
+                  class="img-fluid"
+                />
+              </div>
+              <div class="img-item img-item-2">
+                <img
+                  src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                  alt="Coffee being prepared"
+                  class="img-fluid"
+                />
+              </div>
+              <div class="img-item img-item-3">
+                <img
+                  src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                  alt="Coffee beans"
+                  class="img-fluid"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Our Selection</span>
+          <h2 class="section-title">Signature Menu</h2>
+          <div class="divider"></div>
+          <p class="section-description">
+            Explore our handcrafted beverages made with premium ingredients
+          </p>
+        </div>
+        <div class="menu-tabs">
+          <button class="tab-btn active" data-tab="coffee">Coffee</button>
+          <button class="tab-btn" data-tab="tea">Tea</button>
+          <button class="tab-btn" data-tab="food">Food</button>
+        </div>
+        <div class="menu-items">
+          <!-- Coffee Items -->
+          <div class="menu-category active" id="coffee">
+            <div class="menu-item">
+              <div class="item-img">
+                <img
+                  src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                  alt="Espresso"
+                />
+              </div>
+              <div class="item-content">
+                <div class="item-header">
+                  <h3>Haven Espresso</h3>
+                  <span class="price">$3.50</span>
+                </div>
+                <p>
+                  Our signature double shot, rich with caramel and dark
+                  chocolate notes
+                </p>
+                <button
+                  class="btn btn-sm add-to-cart"
+                  data-item="Haven Espresso"
+                  data-price="3.50"
+                >
+                  Add to Order
+                </button>
+              </div>
+            </div>
+            <div class="menu-item">
+              <div class="item-img">
+                <img
+                  src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                  alt="Latte"
+                />
+              </div>
+              <div class="item-content">
+                <div class="item-header">
+                  <h3>Velvet Latte</h3>
+                  <span class="price">$4.75</span>
+                </div>
+                <p>Silky smooth with our house-made vanilla bean syrup</p>
+                <button
+                  class="btn btn-sm add-to-cart"
+                  data-item="Velvet Latte"
+                  data-price="4.75"
+                >
+                  Add to Order
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-category" id="tea">
+            <div class="item-img">
+              <img
+                src="https://imgs.search.brave.com/8uEjNNmyb6hUY1hrJiEf4trIHimRym84bDznQ-a44L8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2QyL2Y0/LzRlL2QyZjQ0ZTkx/NDk1MzgzNGNkNDc4/NGY4NDk3ZjhiZWU2/LmpwZw"
+                alt="Tea"
+              />
+            </div>
+            <div class="item-content">
+              <div class="item-header">
+                 <h3>Masala Chai</h3>
+                <span class="price">$4.75</span>
+              </div>
+              <p>Silky smooth milk with our house-made jaggery</p>
+              <button
+                class="btn btn-sm add-to-cart"
+                data-item="Velvet Latte"
+                data-price="4.75"
+              >
+                Add to Order
+              </button>
+            </div>
+          </div>
+
+          <div class="menu-category" id="food">
+            <div class="item-img">
+              <img
+                src="https://imgs.search.brave.com/J_Mx9_Db-n_hz3jKquPOLNPW0QT_Q4_-YQYEDu-DYFY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvNDYz/NzEyMDU1L3Bob3Rv/L2hhbS1zYW5kd2lj/aC5qcGc_cz02MTJ4/NjEyJnc9MCZrPTIw/JmM9U2REbmh5WXIy/T1U2dHIzZTBxcTU3/OVFPZFdrUFYyclZx/azE1RWhGWlVhaz0"
+                alt="Latte"
+              />
+            </div>
+            <div class="item-content">
+              <div class="item-header">
+                <h3>sandwich</h3>
+                <span class="price">$7.75</span>
+              </div>
+            <p>A fresh, toasted sandwich filled with crisp vegetables, melted cheese, and your choice of savory spreads.</p>
+
+              <button
+                class="btn btn-sm add-to-cart"
+                data-item="Velvet Latte"
+                data-price="4.75"
+              >
+                Add to Order
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="text-center">
+          <a href="#" class="btn btn-primary">View Full Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Take Home</span>
+          <h2 class="section-title">Our Coffee Beans</h2>
+          <div class="divider"></div>
+          <p class="section-description">
+            Freshly roasted beans available for purchase
+          </p>
+        </div>
+        <div class="swiper products-slider">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide product-card">
+              <div class="product-img">
+                <img
+                  src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                  alt="Single Origin Ethiopia"
+                />
+                <div class="product-badge">Bestseller</div>
+              </div>
+              <div class="product-content">
+                <h3>Single Origin Ethiopia</h3>
+                <p class="product-description">
+                  Floral and citrus notes with a tea-like body
+                </p>
+                <div class="product-footer">
+                  <span class="price">$16.99</span>
+                  <button
+                    class="btn btn-sm add-to-cart"
+                    data-item="Ethiopia Beans"
+                    data-price="16.99"
+                  >
+                    Add to Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            
+          </div>
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Community Voices</span>
+          <h2 class="section-title">What Our Customers Say</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="swiper testimonials-slider">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide testimonial-card">
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "The best latte I've ever had! The atmosphere is perfect for
+                getting work done or catching up with friends."
+              </p>
+              <div class="testimonial-author">
+                <img
+                  src="https://randomuser.me/api/portraits/women/43.jpg"
+                  alt="Sarah J."
+                />
+                <div>
+                  <h4>Sarah J.</h4>
+                  <span>Regular since 2018</span>
+                </div>
+              </div>
+            </div>
+            <!-- More testimonials would go here -->
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="section-header">
+              <span class="section-subtitle">Visit Us</span>
+              <h2 class="section-title">Our Locations</h2>
+              <div class="divider"></div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Magarpatta street</h4>
+                <p>411028 Hadapsar, Pune, Maharashtra</p>
+                <p>Open: Mon-Fri 7am-7pm, Sat-Sun 8am-6pm</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-phone-alt"></i>
+              <div>
+                <h4>Reservations</h4>
+                <p>+1 (555) 123-4567</p>
+                <p>hello@uday'sbrewhaven.com</p>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+          <div class="contact-form">
+            <h3>Have Questions?</h3>
+            <form id="contactForm">
+              <div class="form-group">
+                <input type="text" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <input type="email" placeholder="Your Email" required />
+              </div>
+              <div class="form-group">
+                <textarea
+                  placeholder="Your Message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30269.598107896098!2d73.93941885!3d18.497254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2e9ff81f1aae9%3A0x2560343555ac8b53!2sHadapsar%2C%20Pune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1755106783588!5m2!1sen!2sin"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-content">
+          <div class="newsletter-text">
+            <h3>Join Our Coffee Club</h3>
+            <p>Subscribe to get exclusive offers, brewing tips, and updates</p>
+          </div>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email address" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-col">
+            <h4>Uday's Brew Haven</h4>
+            <p>
+              Crafting exceptional coffee experiences since 2013. We're
+              passionate about quality, sustainability, and community.
+            </p>
+            <div class="payment-methods">
+              <i class="fab fa-cc-visa"></i>
+              <i class="fab fa-cc-mastercard"></i>
+              <i class="fab fa-cc-amex"></i>
+              <i class="fab fa-cc-apple-pay"></i>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#story">Our Story</a></li>
+              <li><a href="#menu">Menu</a></li>
+              <li><a href="#products">Products</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Info</h4>
+            <ul>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 411028 Hadapsar, Pune,
+                Maharashtra
+              </li>
+              <li><i class="fas fa-phone-alt"></i> +91 932-599-9657</li>
+              <li><i class="fas fa-envelope"></i> hello@udaysbrewhaven.com</li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Opening Hours</h4>
+            <ul>
+              <li>Monday - Friday: 7:00 - 19:00</li>
+              <li>Saturday: 8:00 - 18:00</li>
+              <li>Sunday: 8:00 - 18:00</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Uday's Brew Haven. All Rights Reserved.</p>
+          <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a href="#" class="back-to-top" id="backToTop">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3>Your Order</h3>
+        <button class="close-cart" id="closeCart">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <div class="empty-cart">
+          <i class="fas fa-coffee"></i>
+          <p>Your cart is empty</p>
+        </div>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total:</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <button class="btn btn-primary btn-block">Checkout</button>
+      </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
